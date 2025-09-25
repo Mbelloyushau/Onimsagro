@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    
+}
+.foodbank{
+    display: flex;
+    flex-direction: row;
+    background-color: #15803d;
+    
+}
+.foodbank-text{
+    margin-top: 150px;
+    margin-left: 50px;
+    
+}
+.foodbank-head{
+    font-size: 50px;
+    color: rgba(16, 16, 24, 0.849);
+    
+}
+.foodbank-paragraph{
+    font-size: 20px;
+    margin-top: 20px;
+    color: gray;
+    text-align: start;
+    
+}
+.donate-btn{
+    margin-top: 30px;
+    padding: 10px 30px;
+    border-radius: 5px;
+    background-color: rgb(27, 126, 27);
+    
+}
+.program-btn{
+    margin-top: 30px;
+    padding: 10px 30px;
+    border-radius: 5px;
+    background-color: rgb(27, 126, 27);
+    
+}
+.foodbank-img{
+    max-width: 40%;
+    margin-left: 150px;
+    margin-top: 150px;
+}
+.foodbank-img img{
+    width: 100%;
+}
